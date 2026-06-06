@@ -23,7 +23,7 @@ export function Layout({ children }: { children: ReactNode }) {
               <span className="text-border">•</span>
               <span>Ananda Permata Dewi</span>
             </div>
-            <p className="text-xs text-muted-foreground mt-4">© 2024 MathKids. All rights reserved.</p>
+            <p className="text-xs text-muted-foreground mt-4">© 2026 Triple R Company. All rights reserved.</p>
           </div>
         </div>
       </footer>
